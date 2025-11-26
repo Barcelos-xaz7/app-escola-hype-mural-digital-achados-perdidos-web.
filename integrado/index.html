@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achados e Perdidos 2.0</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="container header-content">
+                <div class="logo">
+                    <i class="fa-solid fa-magnifying-glass-location"></i>
+                    <h1>Achados<span> Escola</span></h1>
+                </div>
+                <nav class="main-nav">
+                    <button class="nav-btn active" data-view="feed" title="Feed">
+                        <i class="fa-solid fa-house"></i>
+                    </button>
+                    <button class="nav-btn" data-view="dashboard" title="Dashboard">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </button>
+                    <button class="nav-btn" id="login-btn" title="Login">
+                        <i class="fa-solid fa-user"></i>
+                    </button>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main id="main-content" class="container">
+            <!-- Views will be injected here by JS -->
+            <div style="display: flex; justify-content: center; align-items: center; height: 50vh;">
+                <i class="fa-solid fa-spinner fa-spin" style="font-size: 2rem; color: var(--primary);"></i>
+            </div>
+        </main>
+
+        <!-- Floating Action Button for Post -->
+        <button id="fab-post" class="fab" title="Postar Item">
+            <i class="fa-solid fa-plus"></i>
+        </button>
+
+        <!-- Modal -->
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div id="modal-body">
+                    <!-- Form injected by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- App Logic -->
+    <script src="app.js"></script>
+</body>
+
+</html>
